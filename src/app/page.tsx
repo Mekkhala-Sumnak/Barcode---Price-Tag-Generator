@@ -618,6 +618,10 @@ export default function Home() {
 
           </section>
         </main>
+        {/* Footer Credit */}
+        <footer className="border-t border-slate-200/60 bg-white py-3.5 text-center text-xs font-medium text-slate-400 no-print mt-auto">
+          <p>จัดทำโดย ลำดับที่ 58 เมขลา สุ่มนาค</p>
+        </footer>
       </div>
 
       {/* ==================== BULK A4 PRINT PREVIEW MODE ==================== */}
